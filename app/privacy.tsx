@@ -18,10 +18,10 @@ export default function Privacy(){
     <Row><TileIcon icon="shield-checkmark-outline" tone="mint" size={46}/><View style={{flex:1}}><Label heading size={27} weight="heavy" style={{letterSpacing:-0.75}}>Privacy notice</Label><Label color={c.muted} size={14}>Last updated {UPDATED}</Label></View></Row>
     <Card style={{gap:6,backgroundColor:c.pale,borderColor:c.pale}}>
       <Label weight="heavy" scale>The short version</Label>
-      <Label scale>You can use Little English Wins without an account. Your progress stays on your device. We only receive information when you choose to send us a message through the contact form.</Label>
+      <Label scale>You can use Little English Wins without an account, and then your progress stays on your device. If you choose to sign in with your email, we store your email address and your learning progress so you can see it on all your devices. We also receive the messages you send through the contact form.</Label>
     </Card>
-    <Section title="No accounts">
-      <Label scale>There is no sign-up or login. We do not ask for your name, email address or phone number to use the app.</Label>
+    <Section title="Using the app as a guest">
+      <Label scale>An account is optional. Without one, we do not ask for your name, email address or phone number, and nothing about your learning is sent to us.</Label>
     </Section>
     <Section title="What stays on your device">
       <Label scale>The app saves the following in your browser's storage or in the app's storage on your phone:</Label>
@@ -29,7 +29,16 @@ export default function Privacy(){
       <Point>Words and sentences you bookmark.</Point>
       <Point>Entries you write in your English diary.</Point>
       <Point>Your settings: theme, translation language, reading size, speech speed and level.</Point>
-      <Label scale>This information is not sent to us. To remove it, clear this site's data in your browser settings, or uninstall the app.</Label>
+      <Label scale>If you use the app as a guest, this information is not sent to us. To remove it, clear this site's data in your browser settings, or uninstall the app.</Label>
+    </Section>
+    <Section title="If you sign in with your email">
+      <Label scale>Signing in is optional. It lets you keep the same progress on your phone, tablet and computer. When you sign in:</Label>
+      <Point>We store your email address, when you created your account and when you last signed in.</Point>
+      <Point>We store a copy of the information listed above: the lessons and days you completed and the dates you practised, your bookmarks, your diary entries and your settings. Your progress on this device is added to your account the first time you sign in.</Point>
+      <Point>To sign in, we email you a one-time code. There is no password.</Point>
+      <Label scale>Your account is stored with Supabase, our database and sign-in provider. Sign-in codes are sent by Resend, our email delivery provider. Both process technical information such as your IP address to run and protect their services. Your account can only be read by you when signed in, and by us to run the app and to count how many people use it. We do not use your email for newsletters or marketing.</Label>
+      <Label scale>To delete your account and everything stored in it, sign in, open Your account and choose “Delete my account”. Signing out removes your progress from that device but keeps it in your account.</Label>
+      <Button kind="soft" href="/account" icon="person-circle-outline">Your account</Button>
     </Section>
     <Section title="Listening and speaking practice">
       <Point>Voice recordings you make in Speak & Practice stay on your device so you can play them back. They are not uploaded. The app asks for microphone access only when you tap “Record my voice”.</Point>

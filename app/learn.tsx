@@ -8,6 +8,7 @@ import {Download} from '../src/download';
 import {Games,Quiz,Speaking,Writing} from '../src/practice';
 import {route} from '../src/shell';
 import {streak,useProfile} from '../src/store';
+import {cloudEnabled} from '../src/cloud';
 import {Audio,Button,Card,Divider,Icon,Input,Label,Pill,Row,Save,TileIcon,useColors} from '../src/ui';
 
 type Word=typeof words[number];
@@ -134,7 +135,7 @@ function Conversations({id}:{id?:string}){
   </>;
 }
 function Settings(){
-  const {profile,preferences}=useProfile(),p=profile.preferences;
+  const {profile,preferences,account}=useProfile(),p=profile.preferences;
   return <>
     <Title title="Settings" description="Make practice comfortable for you." section="settings"/>
     <Card style={{gap:11}}>
@@ -149,7 +150,7 @@ function Settings(){
       <Label weight="heavy">Conversation level</Label>
       <Row style={{flexWrap:'wrap'}}>{levelNames.map(level=><Button key={level} kind={p.level===level?'primary':'soft'} onPress={()=>preferences({level})}>{level}</Button>)}</Row>
     </Card>
-    <Card><Label>Guest access · Your progress, bookmarks and writing are saved on this device.</Label></Card>
+    <Card style={{gap:8}}><Label>{account?`Signed in as ${account.email} · Your progress, bookmarks, writing and settings sync to your account.`:'Guest access · Your progress, bookmarks and writing are saved on this device.'}</Label>{cloudEnabled&&<Button kind="soft" href="/account">{account?'Manage account':'Save progress on all your devices'}</Button>}</Card>
   </>;
 }
 const searchItems = [

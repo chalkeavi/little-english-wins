@@ -31,7 +31,7 @@ test('search, bookmark, translate and save writing',async({page})=>{
   await search.press('Enter');
   await page.getByRole('link',{name:/^appointment a meeting planned/}).click();
   await page.getByRole('button',{name:'Bookmark',exact:true}).click();
-  await page.getByRole('link',{name:'Open settings'}).click();
+  await page.getByRole('link',{name:'Settings',exact:true}).click();
   await page.getByRole('button',{name:/Hindi/}).click();
   await page.getByRole('button',{name:'Dark',exact:true}).click();
   await page.getByRole('link',{name:'Saved items',exact:true}).click();
