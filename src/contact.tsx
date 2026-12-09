@@ -4,7 +4,7 @@ import {Button,Card,Icon,Input,Label,Row,useColors} from './ui';
 
 // Web3Forms keeps the recipient address on its server. The access key only
 // identifies the form and is designed to be public, so it can live in this file.
-export const WEB3FORMS_ACCESS_KEY='';
+export const WEB3FORMS_ACCESS_KEY='17613400-dc72-402e-8c13-a47997c97239';
 const ENDPOINT='https://api.web3forms.com/submit';
 export const topics=['Feedback','Suggestion','General enquiry'] as const;
 type Topic=typeof topics[number];
