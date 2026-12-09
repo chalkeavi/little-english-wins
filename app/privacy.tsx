@@ -37,7 +37,7 @@ export default function Privacy(){
     </Section>
     <Section title="Contact form">
       <Label scale>If you send us a message, we receive the type of message, the subject and the details you type. Please do not include passwords or private information you would not want to share.</Label>
-      <Label scale>The form is delivered by Web3Forms (Web3Creative), which forwards it to us by email. Web3Forms stores submissions and uses service providers, including spam-filtering services, to process them. Like any web service, it also receives technical information such as your IP address. We use your message only to read and respond to your feedback, suggestions and questions.</Label>
+      <Label scale>The form is delivered by Web3Forms (Web3Creative), which forwards it to us by email. Web3Forms stores submissions and uses service providers, including spam-filtering services, to process them. Like any web service, it also receives technical information such as your IP address. We use your message only to read and act on your feedback, suggestions and questions.</Label>
     </Section>
     <Section title="Hosting">
       <Label scale>The website is hosted on Cloudflare Pages. Cloudflare processes technical information such as IP addresses to deliver the site and protect it from attacks.</Label>
