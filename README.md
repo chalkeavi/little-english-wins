@@ -52,7 +52,24 @@ Run `npm run build:web` and publish the contents of `dist/` to any HTTPS static 
 
 Append new records without reordering existing rows because persisted bookmarks and completion depend on their IDs. To add a language, extend the translation maps and the language preference in the profile and settings. The content stays independent of the UI.
 
-The profile repository in `src/store.tsx` reads and writes a versioned AsyncStorage record. A future Supabase adapter can implement the same load and save boundary, keeping the existing learning components and identifiers. For multi-device sync, reconcile completions and activity dates by ID and preserve diary edits with timestamps.
+The profile repository in `src/store.tsx` reads and writes a versioned AsyncStorage record. Guests keep everything on the device.
+
+## Optional accounts and sync
+
+Learners can sign in at `/account` with an emailed one-time code (Supabase Auth, no password). The first sign-in moves the device's guest progress into the account; after that, `src/store.tsx` pulls, merges and pushes on sign-in, shortly after each change, and when the app comes back to the foreground. `src/sync.ts` holds the merge rules: completions and practice days are never lost, diary entries merge by ID with the newest edit winning, and the newest settings and bookmark list win. Signing out clears the device copy.
+
+- Put the project URL and publishable key in `src/cloud.ts` (or `EXPO_PUBLIC_SUPABASE_URL` and `EXPO_PUBLIC_SUPABASE_KEY` at build time). Both are public by design. Without them the app stays guest-only and `/account` says accounts are coming soon.
+- Apply `supabase/migrations/` to create the `progress` table, its row level security policies and the `delete_my_account` function.
+- In Supabase Auth, set the email template to send `{{ .Token }}` instead of a link, and configure custom SMTP. The built-in sender only reaches the project's team members.
+- `/progress` shows the streak, best streak, weekly activity, a 28-day practice calendar and completion by area, for guests and signed-in learners alike.
+
+Test the account flow against a stand-in server:
+
+```sh
+EXPO_PUBLIC_SUPABASE_URL=https://fake.supabase.test EXPO_PUBLIC_SUPABASE_KEY=test npm run build:web
+npx expo serve --port 3000
+AMI_FAKE_SUPABASE=https://fake.supabase.test npx playwright test
+```
 
 ## Verify
 

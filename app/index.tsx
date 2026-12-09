@@ -4,11 +4,12 @@ import {useRouter} from 'expo-router';
 import {challenge,dailyIndex,modules,words} from '../content';
 import {Audio,Button,Card,HeroArt,Icon,Label,Pill,Row,TileIcon,useColors,useViewportWidth} from '../src/ui';
 import {route} from '../src/shell';
+import {cloudEnabled} from '../src/cloud';
 import {streak,useProfile} from '../src/store';
 
 export default function Home() {
   const width=useViewportWidth(), c=useColors(), router=useRouter();
-  const {profile,ready}=useProfile();
+  const {profile,ready,account}=useProfile();
   const desktop=width>=1000, columns=width>=1150?3:width>=570?2:1;
   const completed=challenge.filter(d=>profile.completed['day-'+d.day]).length;
   const next=challenge.find(d=>!profile.completed['day-'+d.day])??challenge[0];
@@ -21,9 +22,9 @@ export default function Home() {
         <Label size={desktop?28:23} weight="heavy" heading style={{letterSpacing:-0.9}}>Your learning dashboard</Label>
         <Label size={13} color={c.muted} style={{marginTop:3}}>A few minutes of English can make a difference.</Label>
       </View>
-      <Row style={{gap:8,backgroundColor:c.panel,borderWidth:1,borderColor:c.line,borderRadius:24,paddingVertical:7,paddingHorizontal:12}}>
-        <Icon name="flame" size={18} color="#E87B45"/><Label size={12} weight="bold">{streak(profile.activity)} day streak</Label>
-      </Row>
+      <Pressable accessibilityRole="link" accessibilityLabel={`${streak(profile.activity)} day streak. Open my progress`} onPress={()=>router.push('/progress')}><Row style={{gap:8,backgroundColor:c.panel,borderWidth:1,borderColor:c.line,borderRadius:24,paddingVertical:7,paddingHorizontal:12}}>
+        <Icon name="flame" size={18} color="#E87B45"/><Label size={12} weight="bold">{streak(profile.activity)} day streak</Label><Icon name="chevron-forward" size={13} color={c.muted}/>
+      </Row></Pressable>
     </Row>
     <View style={{backgroundColor:c.hero,borderRadius:23,overflow:'hidden',minHeight:desktop?265:undefined,flexDirection:desktop?'row':'column',alignItems:'stretch'}}>
       <View style={{flex:desktop?1:undefined,padding:desktop?29:21,gap:10,justifyContent:'center',zIndex:1}}>
@@ -58,6 +59,11 @@ export default function Home() {
         </Row>)}
       </Card>
     </View>
+    {ready&&cloudEnabled&&!account&&<Card style={{flexDirection:width>=700?'row':'column',alignItems:width>=700?'center':'flex-start',gap:12,padding:17}}>
+      <TileIcon icon="cloud-upload-outline" tone="mint" size={36}/>
+      <View style={{flex:width>=700?1:undefined}}><Label size={15} weight="heavy">Save your progress on all your devices</Label><Label size={12} color={c.muted}>Sign in with your email to see your streak and progress on your phone and computer.</Label></View>
+      <Button href="/account" kind="soft" tail="arrow-forward">Sign in with email</Button>
+    </Card>}
     <View style={{gap:12}}>
       <View><Label size={22} heading weight="heavy" style={{letterSpacing:-0.55}}>Explore & practice</Label><Label size={13} color={c.muted}>Pick an activity to practice what matters to you.</Label></View>
       <View style={{gap:12,flexDirection:'row',flexWrap:'wrap'}}>
