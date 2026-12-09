@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Little English Wins",
+    "slug": "little-english-wins",
+    "scheme": "englishwithami",
+    "version": "1.0.0",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.englishwithami.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.englishwithami.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow Little English Wins to record your speaking practice."
+        }
+      ]
+    ],
+    "icon": "./assets/icon.png"
+  }
+}
