@@ -48,6 +48,7 @@ Run `npm run build:web` and publish the contents of `dist/` to any HTTPS static 
 - `content/readings.ts` holds original passages and translations, important word references, a comprehension question and answer, and a speaking prompt.
 - `content/mistakes.ts` holds incorrect sentences, corrections and explanations.
 - `content/index.ts` assembles the challenge and the speaking prompts. Keep the beginner program at 30 days when adding or expanding the general library.
+- `content/daily.json` holds the Today's English lessons shown at `/today`. A scheduled Claude task adds one lesson a day by following `agent/daily-lesson.md`. `npm run check:daily` validates the file, and `npm run build:web` runs that check first so a bad lesson can't be published.
 - `content/worksheets.ts` defines the shared PDF content. Run `node scripts/pdfs.cjs` after content updates. Web downloads use the generated PDFs in `public/printables`. Android and iOS generate and share a PDF from the same worksheet data.
 
 Append new records without reordering existing rows because persisted bookmarks and completion depend on their IDs. To add a language, extend the translation maps and the language preference in the profile and settings. The content stays independent of the UI.

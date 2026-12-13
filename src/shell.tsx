@@ -25,8 +25,8 @@ export function Shell({children}:{children:ReactNode}) {
   const {section,id,q}=useLocalSearchParams<{section?:string;id?:string;q?:string}>();
   const {profile,preferences,error}=useProfile();
   const [menu,setMenu]=useState(false),[query,setQuery]=useState('');
-  const active=path==='/'?'home':path==='/privacy'?'privacy':path==='/contact'?'contact':section;
-  const navigate=(target:string)=>{setMenu(false);router.push(target==='home'?'/':target==='privacy'||target==='contact'?`/${target}`:route(target));};
+  const active=path==='/'?'home':path==='/today'?'today':path==='/privacy'?'privacy':path==='/contact'?'contact':section;
+  const navigate=(target:string)=>{setMenu(false);router.push(target==='home'?'/':target==='privacy'||target==='contact'||target==='today'?`/${target}`:route(target));};
   const search=()=>{if(query.trim()){setMenu(false);router.push({pathname:'/learn',params:{section:'search',q:query.trim()}});}};
   const navItem=(item:{id:string;title:string;icon:IconName})=><Pressable key={item.id} accessibilityRole="link" accessibilityState={{selected:active===item.id}} onPress={()=>navigate(item.id)} style={({pressed,hovered}:{pressed:boolean;hovered?:boolean})=>({backgroundColor:active===item.id||hovered?c.pale:'transparent',opacity:pressed?0.75:1,minHeight:42,borderRadius:10,paddingHorizontal:12,flexDirection:'row',alignItems:'center',gap:12})}>
     <Icon name={item.icon} color={active===item.id?c.brand:c.muted} size={19}/>
@@ -34,7 +34,9 @@ export function Shell({children}:{children:ReactNode}) {
   </Pressable>;
   const links=<>
     <Label size={10} weight="heavy" color={c.muted} style={{letterSpacing:1.35,marginLeft:12,marginBottom:7}}>LEARN</Label>
-    {navigation.slice(0,7).map(navItem)}
+    {navItem(navigation[0])}
+    {navItem({id:'today',title:"Today's English",icon:'newspaper-outline'})}
+    {navigation.slice(1,7).map(navItem)}
     <Label size={10} weight="heavy" color={c.muted} style={{letterSpacing:1.35,marginLeft:12,marginTop:16,marginBottom:7}}>PRACTICE</Label>
     {navigation.slice(7).map(navItem)}
     <View style={{height:1,backgroundColor:c.line,marginVertical:12}}/>
@@ -57,7 +59,7 @@ export function Shell({children}:{children:ReactNode}) {
       <View style={{flex:1,minWidth:0}}>
         <View style={{borderBottomColor:c.line,borderBottomWidth:1,backgroundColor:c.panel}}>
           <Row style={{justifyContent:'space-between',paddingHorizontal:desktop?30:14,height:68,gap:6}}>
-            {desktop?<Row style={{gap:7}}><Label size={13} color={c.muted}>My workspace</Label><Icon name="chevron-forward" size={12} color={c.muted}/><Label size={13} weight="bold">{navigation.find(x=>x.id===active)?.title??{privacy:'Privacy notice',contact:'Contact us'}[active as 'privacy'|'contact']??'Learning library'}</Label></Row>:<Row><Button kind="ghost" icon={menu?'close':'menu'} label={menu?'Close navigation':'Open navigation'} onPress={()=>setMenu(!menu)}/><Brand/></Row>}
+            {desktop?<Row style={{gap:7}}><Label size={13} color={c.muted}>My workspace</Label><Icon name="chevron-forward" size={12} color={c.muted}/><Label size={13} weight="bold">{navigation.find(x=>x.id===active)?.title??{privacy:'Privacy notice',contact:'Contact us',today:"Today's English"}[active as 'privacy'|'contact'|'today']??'Learning library'}</Label></Row>:<Row><Button kind="ghost" icon={menu?'close':'menu'} label={menu?'Close navigation':'Open navigation'} onPress={()=>setMenu(!menu)}/><Brand/></Row>}
             <Row style={{gap:8}}>
               {!compact&&searchBox}
               <Button kind="ghost" icon={profile.preferences.theme==='dark'?'sunny-outline':'moon-outline'} label="Toggle light or dark mode" onPress={()=>preferences({theme:profile.preferences.theme==='dark'?'light':'dark'})}/>
