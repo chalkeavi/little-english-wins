@@ -8,7 +8,9 @@ site, so the lesson goes live with no server code.
 ## Steps
 
 1. Work out today's date in India (Asia/Kolkata). If `content/daily.json`
-   already has a lesson for that date, stop and report "already posted".
+   already has a lesson for that date, skip the Today's English lesson and
+   report "already posted" (still do any other daily tasks, such as
+   `agent/loud-reading.md`).
 2. Pick one real, current topic from the last 48 hours or the coming few days.
    Use web search and open at least one reputable source page to confirm every
    fact you state (dates, numbers, names). Good topics: weather and seasons,
