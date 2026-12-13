@@ -4,6 +4,7 @@ import {useState,type ReactNode} from 'react';
 import {Platform,Pressable,View} from 'react-native';
 import {challenge,conversations,dailyIndex,grammar,mistakes,modules,readings,situations,words} from '../content';
 import {readingSheets,worksheets} from '../content/worksheets';
+import {loudCredit,loudReadings,loudShortCredit,loudSteps,loudWordCount} from '../content/loud';
 import {Download} from '../src/download';
 import {Games,Quiz,Speaking,Writing} from '../src/practice';
 import {route} from '../src/shell';
@@ -133,6 +134,38 @@ function Conversations({id}:{id?:string}){
     {conversations.filter(d=>profile.preferences.level==='All'||d.level===profile.preferences.level).map(d=><Result key={d.id} section="conversations" id={d.id} title={d.title} sub={d.level} done={!!profile.completed[d.id]}/>)}
   </>;
 }
+function LoudReading({id}:{id?:string}){
+  const c=useColors(),{profile,ready,complete}=useProfile();
+  const reading=loudReadings.find(r=>r.id===id);
+  const [minutes,setMinutes]=useState<5|10>(reading?.minutes??5);
+  if(reading){
+    const group=loudReadings.filter(r=>r.minutes===reading.minutes),next=group[(group.indexOf(reading)+1)%group.length];
+    const done=!!profile.completed[reading.id];
+    return <>
+      <Title title={reading.title} description={`${reading.topic} · ${loudWordCount(reading)} words · about ${reading.minutes} minutes aloud`} section="loud" back/>
+      <Row style={{flexWrap:'wrap'}}><Pill>{`${reading.minutes}-MINUTE READING`}</Pill><Pill tone={reading.level==='Beginner'?'mint':'peach'}>{reading.level.toUpperCase()}</Pill>{done&&<Pill tone="mint">READ ALOUD</Pill>}</Row>
+      <Card style={{gap:6,backgroundColor:c.pale,borderColor:c.pale}}><Row><Icon name="mic-outline"/><Label weight="heavy">Reading tip</Label></Row><Label scale>{reading.tip}</Label></Card>
+      <Card style={{gap:14}}>
+        {reading.paragraphs.map((text,i)=><View key={i} style={{gap:2}}><Label size={17} scale style={{lineHeight:Math.ceil((17+profile.preferences.font)*1.6)}}>{text}</Label><Audio text={text} label={`Listen to paragraph ${i+1}`}/></View>)}
+        <Divider/>
+        <View accessibilityLabel="Take from it" style={{gap:5}}><Label weight="heavy" size={17} color={c.brand}>Take from it:</Label>{reading.takeaway.map(line=><Label key={line} scale weight="bold">{line}</Label>)}</View>
+        <Divider/>
+        <Label size={13} color={c.muted}>{loudCredit(reading)}</Label>
+      </Card>
+      <Row style={{flexWrap:'wrap'}}>
+        <Button icon="checkmark" disabled={!ready||done} onPress={()=>complete(reading.id)}>{done?'Reading completed':'I read it aloud'}</Button>
+        <Button kind="soft" tail="arrow-forward" href={route('loud',next.id)}>Next {reading.minutes}-minute reading</Button>
+      </Row>
+    </>;
+  }
+  const list=loudReadings.filter(r=>r.minutes===minutes);
+  return <>
+    <Title title="Loud Reading" description="Read a motivating passage aloud each day. Practise speaking and learn a useful idea at the same time." section="loud"/>
+    <Card style={{gap:7}}><Label weight="heavy">How to read aloud</Label>{loudSteps.map((step,i)=><Label key={step} scale>{i+1}. {step}</Label>)}</Card>
+    <Row style={{flexWrap:'wrap'}}>{([5,10] as const).map(m=><Button key={m} kind={minutes===m?'primary':'soft'} onPress={()=>setMinutes(m)}>{`${m}-minute readings (${loudReadings.filter(r=>r.minutes===m).length})`}</Button>)}</Row>
+    {list.map(r=><Result key={r.id} section="loud" id={r.id} title={r.title} sub={`${r.topic} · ${loudWordCount(r)} words · about ${r.minutes} min · ${loudShortCredit(r)}`} done={!!profile.completed[r.id]}/>)}
+  </>;
+}
 function Settings(){
   const {profile,preferences}=useProfile(),p=profile.preferences;
   return <>
@@ -159,6 +192,7 @@ const searchItems = [
   ...grammar.map(g=>({title:g.title,sub:g.explanation,section:'grammar',id:g.id})),
   ...conversations.map(d=>({title:d.title,sub:d.level,section:'conversations',id:d.id})),
   ...readings.map(r=>({title:r.title,sub:r.text,section:'reading',id:r.id})),
+  ...loudReadings.map(r=>({title:r.title,sub:`Loud Reading · ${r.topic} · ${loudShortCredit(r)}`,section:'loud',id:r.id})),
   ...mistakes.map(m=>({title:m.incorrect,sub:m.correct,section:'mistakes',id:m.id})),
 ];
 function Search({query}:{query:string}){
@@ -184,7 +218,8 @@ export default function Learn(){
   else if(section==='reading'){
     const reading=readings.find(r=>r.id===id);
     body=reading?<><Title title="Read & Learn" section={section} back/><ReadingBody reading={reading}/></>:<><Title title="Read & Learn" description="20 short stories about people and everyday life." section={section}/>{readings.map(r=><Result key={r.id} id={r.id} section={section} title={r.title} done={!!profile.completed[r.id]}/>)}</>;
-  }else if(section==='speak')body=<><Title title="Speak & Practice" section={section} description="Build confidence by speaking a little at a time."/><Speaking/></>;
+  }else if(section==='loud')body=<LoudReading id={id}/>;
+  else if(section==='speak')body=<><Title title="Speak & Practice" section={section} description="Build confidence by speaking a little at a time."/><Speaking/></>;
   else if(section==='mistakes')body=<><Title title="Common English Mistakes" section={section} description="See the correction and the reason behind it." back={!!id}/>{mistakes.filter(m=>!id||m.id===id).map(m=><Card key={m.id} style={{gap:5}}><Label scale color={c.rose}>Incorrect · {m.incorrect}</Label><Label scale weight="bold" color={c.green}>Correct · {m.correct}</Label><Label scale>{m.explanation}</Label></Card>)}</>;
   else if(section==='writing')body=<><Title title="Writing Practice" section={section} description="Build sentences and keep your own English diary."/><Writing/></>;
   else if(section==='games')body=<><Title title="Games & Quizzes" section={section} description="Choose a short activity and review at your own pace."/><Games/></>;

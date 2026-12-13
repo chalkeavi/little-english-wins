@@ -36,9 +36,9 @@ export function Shell({children}:{children:ReactNode}) {
     <Label size={10} weight="heavy" color={c.muted} style={{letterSpacing:1.35,marginLeft:12,marginBottom:7}}>LEARN</Label>
     {navItem(navigation[0])}
     {navItem({id:'today',title:"Today's English",icon:'newspaper-outline'})}
-    {navigation.slice(1,7).map(navItem)}
+    {navigation.slice(1,8).map(navItem)}
     <Label size={10} weight="heavy" color={c.muted} style={{letterSpacing:1.35,marginLeft:12,marginTop:16,marginBottom:7}}>PRACTICE</Label>
-    {navigation.slice(7).map(navItem)}
+    {navigation.slice(8).map(navItem)}
     <View style={{height:1,backgroundColor:c.line,marginVertical:12}}/>
     {navItem({id:'saved',title:'Saved items',icon:'bookmark-outline'})}
     {navItem({id:'settings',title:'Settings',icon:'settings-outline'})}
