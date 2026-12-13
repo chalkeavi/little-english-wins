@@ -105,3 +105,19 @@ test('games give explanations, accept retries and run without startup errors',as
   await expect(page.getByText('a meeting planned for a certain time')).toBeVisible();
   expect(errors).toEqual([]);
 });
+
+test('loud reading lists 5- and 10-minute passages with a takeaway and credit',async({page})=>{
+  await page.goto('/learn?section=loud');
+  await expect(page.getByText('How to read aloud')).toBeVisible();
+  await expect(page.getByRole('link',{name:/^Thirteen small habits/})).toBeVisible();
+  await page.getByRole('button',{name:/^10-minute readings/}).click();
+  await page.getByRole('link',{name:/^The three questions/}).click();
+  await expect(page).toHaveURL(/section=loud&id=ten-tolstoy-questions/);
+  await expect(page.getByText('Take from it:')).toBeVisible();
+  await expect(page.getByText(/Adapted in simple English from The Three Questions by Leo Tolstoy/)).toBeVisible();
+  await page.goto('/learn?section=loud&id=five-summary-atomic-habits');
+  await expect(page.getByText(/not affiliated with or endorsed by the author or publisher/)).toBeVisible();
+  await page.getByRole('button',{name:'I read it aloud'}).click();
+  await page.reload();
+  await expect(page.getByRole('button',{name:'Reading completed'})).toBeDisabled();
+});

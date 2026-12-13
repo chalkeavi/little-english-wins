@@ -46,6 +46,7 @@ Run `npm run build:web` and publish the contents of `dist/` to any HTTPS static 
 - `content/grammar.ts` holds the explanation, examples, quiz prompt, correct answer and two distractors for each lesson. The answer position rotates.
 - `content/conversations.ts` holds original two-person dialogues. Each row starts with the title and two speaker names, followed by alternating lines. Include the difficulty level in the exported records.
 - `content/readings.ts` holds original passages and translations, important word references, a comprehension question and answer, and a speaking prompt.
+- `content/loud-reading.json` holds the Loud Reading passages (5- and 10-minute read-aloud texts with a reading tip, a two-line "Take from it" and a credit). Each is a public-domain retelling, an original passage, or an own-words summary of a book. Follow `agent/loud-reading.md` when adding passages and run `npm run check:loud`.
 - `content/mistakes.ts` holds incorrect sentences, corrections and explanations.
 - `content/index.ts` assembles the challenge and the speaking prompts. Keep the beginner program at 30 days when adding or expanding the general library.
 - `content/worksheets.ts` defines the shared PDF content. Run `node scripts/pdfs.cjs` after content updates. Web downloads use the generated PDFs in `public/printables`. Android and iOS generate and share a PDF from the same worksheet data.

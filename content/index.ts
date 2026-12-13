@@ -4,13 +4,15 @@ import { grammar } from './grammar';
 import { readings } from './readings';
 import { conversations } from './conversations';
 import { mistakes } from './mistakes';
-export { words, situations, grammar, readings, conversations, mistakes };
+import { loudReadings } from './loud';
+export { words, situations, grammar, readings, conversations, mistakes, loudReadings };
 export const modules = [
   {id:'daily', title:'Daily English', text:'Useful phrases for everyday moments', icon:'sunny-outline', color:'peach', count:'100 sentences'},
   {id:'grammar', title:'Basic Grammar', text:'Simple rules, clear examples', icon:'text-outline', color:'lavender', count:'30 lessons'},
   {id:'vocabulary', title:'Vocabulary', text:'Build your everyday word bank', icon:'book-outline', color:'mint', count:'151 words'},
   {id:'conversations', title:'Conversations', text:'Practice real-life conversations', icon:'chatbubbles-outline', color:'pink', count:'30 dialogues'},
   {id:'reading', title:'Read & Learn', text:'Short stories with questions', icon:'library-outline', color:'blue', count:'20 readings'},
+  {id:'loud', title:'Loud Reading', text:'Read motivating passages aloud', icon:'megaphone-outline', color:'pink', count:`${loudReadings.length} passages`},
   {id:'speak', title:'Speak & Practice', text:'Listen, repeat, and find your voice', icon:'mic-outline', color:'peach', count:'Speaking activities'},
   {id:'mistakes', title:'Common Mistakes', text:'Small fixes for clearer English', icon:'checkmark-circle-outline', color:'mint', count:'50 examples'},
   {id:'writing', title:'Writing Practice', text:'Build sentences and keep a diary', icon:'create-outline', color:'pink', count:'Daily prompts'},

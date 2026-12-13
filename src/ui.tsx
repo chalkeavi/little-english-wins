@@ -53,7 +53,7 @@ export function Input({value,onChangeText,placeholder,multiline=false,label}:{va
   const c=useColors();
   return <TextInput accessibilityLabel={label??placeholder} value={value} onChangeText={onChangeText} placeholder={placeholder} placeholderTextColor={c.muted} multiline={multiline} style={{backgroundColor:c.panel,borderColor:c.line,borderWidth:1,borderRadius:12,color:c.text,padding:13,minHeight:multiline?125:46,textAlignVertical:multiline?'top':'center',fontSize:15,fontFamily:'AmiRegular'}}/>;
 }
-export function Audio({text,caption}:{text:string;caption?:string}) {
+export function Audio({text,caption,label}:{text:string;caption?:string;label?:string}) {
   const {profile}=useProfile();
   const [failed,setFailed]=useState(false);
   const play=async()=>{
@@ -65,7 +65,7 @@ export function Audio({text,caption}:{text:string;caption?:string}) {
     } catch {setFailed(true);}
   };
   return <View style={{alignSelf:'flex-start'}}>
-    <Button kind="ghost" icon="volume-medium-outline" label={caption??`Listen to ${text}`} onPress={play}>{caption}</Button>
+    <Button kind="ghost" icon="volume-medium-outline" label={label??caption??`Listen to ${text}`} onPress={play}>{caption}</Button>
     {failed&&<Label size={12}>Speech playback is unavailable on this device.</Label>}
   </View>;
 }

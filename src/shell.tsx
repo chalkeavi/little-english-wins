@@ -34,9 +34,9 @@ export function Shell({children}:{children:ReactNode}) {
   </Pressable>;
   const links=<>
     <Label size={10} weight="heavy" color={c.muted} style={{letterSpacing:1.35,marginLeft:12,marginBottom:7}}>LEARN</Label>
-    {navigation.slice(0,7).map(navItem)}
+    {navigation.slice(0,8).map(navItem)}
     <Label size={10} weight="heavy" color={c.muted} style={{letterSpacing:1.35,marginLeft:12,marginTop:16,marginBottom:7}}>PRACTICE</Label>
-    {navigation.slice(7).map(navItem)}
+    {navigation.slice(8).map(navItem)}
     <View style={{height:1,backgroundColor:c.line,marginVertical:12}}/>
     {navItem({id:'saved',title:'Saved items',icon:'bookmark-outline'})}
     {navItem({id:'settings',title:'Settings',icon:'settings-outline'})}
