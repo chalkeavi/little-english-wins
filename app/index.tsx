@@ -2,6 +2,7 @@ import Head from 'expo-router/head';
 import {Pressable,View} from 'react-native';
 import {useRouter} from 'expo-router';
 import {challenge,dailyIndex,modules,words} from '../content';
+import {dailyLessons} from '../content/daily';
 import {Audio,Button,Card,HeroArt,Icon,Label,Pill,Row,TileIcon,useColors,useViewportWidth} from '../src/ui';
 import {route} from '../src/shell';
 import {streak,useProfile} from '../src/store';
@@ -14,6 +15,7 @@ export default function Home() {
   const next=challenge.find(d=>!profile.completed['day-'+d.day])??challenge[0];
   const wordOffset=ready?dailyIndex()*5:0;
   const recommended=words.slice(wordOffset,wordOffset+5);
+  const news=dailyLessons[0];
   return <View style={{gap:23}}>
     <Head><title>Little English Wins | Everyday English Practice</title><meta name="description" content="Build confidence in everyday English with short lessons, vocabulary, real conversations and a free 30-day challenge."/></Head>
     <Row style={{justifyContent:'space-between',flexWrap:'wrap',gap:8}}>
@@ -36,6 +38,11 @@ export default function Home() {
       </View>
       <View style={{width:desktop?'45%':'100%',height:desktop?undefined:212,minHeight:desktop?265:212,overflow:'hidden'}}><HeroArt/></View>
     </View>
+    {news&&<Pressable accessibilityRole="link" onPress={()=>router.push('/today')} style={({hovered,pressed}:{hovered?:boolean;pressed:boolean})=>({flexDirection:'row',alignItems:'center',gap:12,backgroundColor:c.panel,borderWidth:1,borderColor:hovered?c.brand:c.line,borderRadius:20,padding:15,opacity:pressed?0.75:1})}>
+      <TileIcon icon="newspaper-outline" tone="peach" size={42}/>
+      <View style={{flex:1}}><Label size={11} weight="heavy" color={c.brand} style={{letterSpacing:0.7}}>TODAY'S ENGLISH · PHRASE OF THE DAY</Label><Label size={16} weight="heavy">{news.phrase.text}</Label><Label size={12} color={c.muted}>{news.title}</Label></View>
+      <Icon name="chevron-forward" size={18} color={c.muted}/>
+    </Pressable>}
     <View style={{flexDirection:width>=760?'row':'column',gap:16}}>
       <Card style={{flex:1,padding:17,gap:12}}>
         <Row><TileIcon icon="calendar-outline" size={36}/><Label size={16} weight="heavy" heading>Today's lesson</Label></Row>

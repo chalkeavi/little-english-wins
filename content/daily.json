@@ -1,0 +1,40 @@
+[
+  {
+    "date": "2026-12-13",
+    "title": "Look up tonight: the Geminid meteor shower",
+    "topic": "Science and sky",
+    "level": "Beginner",
+    "news": "This weekend, people around the world can see the Geminid meteor shower. It is one of the best meteor showers of the year. Tiny pieces of rock burn up in the sky and look like shooting stars. Scientists say the shower is strongest on 14 December, and the best time to look is around 2 a.m.",
+    "sources": [
+      {"name": "Universe Today", "url": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors"},
+      {"name": "EarthSky", "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/"}
+    ],
+    "phrase": {
+      "text": "keep an eye out for",
+      "meaning": "to watch carefully so you notice something when it appears",
+      "hi": "किसी चीज़ पर नज़र रखना",
+      "mr": "एखाद्या गोष्टीवर लक्ष ठेवणे"
+    },
+    "examples": [
+      {"sentence": "Keep an eye out for shooting stars after midnight tonight.", "note": "Use it for something you hope to see."},
+      {"sentence": "I'm going to keep an eye out for the Geminids from my roof.", "note": "\"I'm going to\" talks about a plan."},
+      {"sentence": "Can you keep an eye out for my bus? I'm checking my phone.", "note": "You can use it in everyday life, too."}
+    ],
+    "words": [
+      {"term": "meteor", "meaning": "a small piece of rock that burns and shines as it falls through the sky"},
+      {"term": "shooting star", "meaning": "the everyday name for a meteor"},
+      {"term": "peak", "meaning": "the time when something is at its highest or strongest"},
+      {"term": "the naked eye", "meaning": "your eyes alone, without a telescope or binoculars"}
+    ],
+    "tip": {
+      "title": "Talking about plans with \"going to\"",
+      "text": "Use am/is/are + going to + verb for a plan you already made. \"We are going to watch the sky tonight.\" \"She is going to wake up at 2 a.m.\""
+    },
+    "speak": "Say two sentences about tonight. Use \"I'm going to\" and \"keep an eye out for\". Example: \"I'm going to go outside at 2 a.m. I'll keep an eye out for shooting stars.\"",
+    "quiz": [
+      {"question": "\"Keep an eye out for\" means…", "options": ["close your eyes", "watch carefully so you notice something", "go to an eye doctor"], "answer": 1},
+      {"question": "Choose the correct sentence.", "options": ["I going to watch the stars.", "I am go to watch the stars.", "I am going to watch the stars."], "answer": 2},
+      {"question": "When something is at its strongest, it is at its…", "options": ["peak", "bottom", "start"], "answer": 0}
+    ]
+  }
+]
