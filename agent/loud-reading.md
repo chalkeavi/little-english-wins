@@ -2,6 +2,8 @@
 
 Each daily run adds **2 new 5-minute and 2 new 10-minute passages** to the Loud Reading section (`/learn?section=loud`).
 
+If `content/loud-reading.json` already has passages whose `added` date is today's India date, today's passages are done: skip this task.
+
 ## Where and how
 
 - Data file: `content/loud-reading.json`, a JSON array. **Append** four new objects at the end of the array. Never edit, reorder or delete existing entries (learners' progress is stored by `id`).
