@@ -36,5 +36,94 @@
       {"question": "Choose the correct sentence.", "options": ["I going to watch the stars.", "I am go to watch the stars.", "I am going to watch the stars."], "answer": 2},
       {"question": "When something is at its strongest, it is at its…", "options": ["peak", "bottom", "start"], "answer": 0}
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Winter arrives: cold mornings and thick fog",
+    "topic": "Weather and seasons",
+    "level": "Beginner",
+    "news": "Winter is getting stronger in north India this week. The India Meteorological Department says there may be a cold wave in parts of Himachal Pradesh and Uttarakhand on 14 and 15 December, and in Rajasthan on 15 and 16 December. Thick fog is expected this morning in parts of Punjab, Haryana, Delhi and Bihar. Fog can make it hard to see, so some trains and flights may be late. In Delhi, the lowest temperature may drop to about 8 to 10°C.",
+    "sources": [
+      {
+        "name": "India.com",
+        "url": "https://www.india.com/news/india/weather-tomorrow-december-14-imd-forecasts-dense-fog-cold-wave-in-jharkhand-odisha-west-bengal-punjab-haryana-chandigarh-8552833/"
+      },
+      {
+        "name": "NewsBytes",
+        "url": "https://www.newsbytesapp.com/news/india/weather-forecast-for-december-12/story"
+      }
+    ],
+    "phrase": {
+      "text": "bundle up",
+      "meaning": "to put on a lot of warm clothes because it is cold",
+      "hi": "ठंड से बचने के लिए खूब गर्म कपड़े पहनना",
+      "mr": "थंडीपासून बचावासाठी भरपूर उबदार कपडे घालणे"
+    },
+    "examples": [
+      {
+        "sentence": "It's very cold in Shimla today, so bundle up before you go out.",
+        "note": "Often used as advice: \"bundle up\" before going outside."
+      },
+      {
+        "sentence": "The children were bundled up in sweaters, caps and scarves for the school bus.",
+        "note": "\"Bundled up in\" + clothes describes how someone is dressed."
+      },
+      {
+        "sentence": "I always bundle up for my early morning walk in December.",
+        "note": "You can use it for your own daily routine, too."
+      }
+    ],
+    "words": [
+      {
+        "term": "cold wave",
+        "meaning": "a period of days when it is much colder than normal"
+      },
+      {
+        "term": "fog",
+        "meaning": "a thick cloud near the ground that makes it hard to see"
+      },
+      {
+        "term": "temperature",
+        "meaning": "how hot or cold something is, measured in degrees"
+      },
+      {
+        "term": "delay",
+        "meaning": "when something happens later than planned"
+      }
+    ],
+    "tip": {
+      "title": "Comparing with \"-er than\"",
+      "text": "For short adjectives, add -er and use \"than\" to compare two things. \"Today is colder than yesterday.\" \"Delhi is warmer than Shimla in December.\""
+    },
+    "speak": "Say two or three sentences about the weather where you live today. Use \"bundle up\" and one \"-er than\" sentence. Example: \"This morning is colder than yesterday. I'm going to bundle up before I leave for work.\"",
+    "quiz": [
+      {
+        "question": "\"Bundle up\" means…",
+        "options": [
+          "tie things together with string",
+          "put on a lot of warm clothes",
+          "stay at home all day"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "Today is colder than yesterday.",
+          "Today is more cold than yesterday.",
+          "Today is colder that yesterday."
+        ],
+        "answer": 0
+      },
+      {
+        "question": "When a train arrives later than planned, there is a…",
+        "options": [
+          "fog",
+          "temperature",
+          "delay"
+        ],
+        "answer": 2
+      }
+    ]
   }
 ]
