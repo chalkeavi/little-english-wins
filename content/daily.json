@@ -125,5 +125,94 @@
         "answer": 2
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Save power at home: Energy Conservation Day",
+    "topic": "Everyday life",
+    "level": "Beginner",
+    "news": "India marked National Energy Conservation Day on 14 December. The Bureau of Energy Efficiency, part of the Ministry of Power, held the main event at Vigyan Bhawan in New Delhi. Prizes went to factories, buildings and other groups that use less energy, and to the winners of a national painting competition. More than 69 lakh school students took part in the painting competition this year. The message for all of us is simple: small changes at home can save power and money.",
+    "sources": [
+      {
+        "name": "DD India",
+        "url": "https://ddindia.co.in/2026/12/national-energy-conservation-day-2026-to-be-observed-on-december-14/"
+      },
+      {
+        "name": "Indian Masterminds",
+        "url": "https://indianmasterminds.com/news/national-energy-conservation-day-2026-bee-awards-painting-competition-257450/"
+      }
+    ],
+    "phrase": {
+      "text": "every little bit helps",
+      "meaning": "even a small amount of effort, money or help is useful",
+      "hi": "हर छोटी मदद या कोशिश भी काम आती है",
+      "mr": "प्रत्येक छोटी मदत किंवा प्रयत्नही उपयोगी पडतो"
+    },
+    "examples": [
+      {
+        "sentence": "Turn off the fan when you leave the room. Every little bit helps.",
+        "note": "Often said after a small piece of advice, to encourage someone."
+      },
+      {
+        "sentence": "Thousands of students drew pictures about saving energy, because every little bit helps.",
+        "note": "It can explain why many small actions are worth doing."
+      },
+      {
+        "sentence": "I can only give 100 rupees. — That's fine, every little bit helps!",
+        "note": "A kind reply when someone offers a small amount of help."
+      }
+    ],
+    "words": [
+      {
+        "term": "energy",
+        "meaning": "power that makes machines, lights and heat work"
+      },
+      {
+        "term": "conservation",
+        "meaning": "saving something and not wasting it"
+      },
+      {
+        "term": "switch off",
+        "meaning": "stop a machine or light by pressing a switch"
+      },
+      {
+        "term": "bill",
+        "meaning": "a paper that shows how much money you must pay"
+      }
+    ],
+    "tip": {
+      "title": "Giving advice with \"should\"",
+      "text": "Use \"should\" + the base verb to give friendly advice. Don't add \"to\" or \"-s\". \"You should switch off the light.\" \"We should use the stairs, not the lift.\""
+    },
+    "speak": "Say two or three sentences about how you save electricity or water at home. Use \"every little bit helps\" and one \"should\" sentence. Example: \"I switch off the geyser after my bath. You should try it too. Every little bit helps!\"",
+    "quiz": [
+      {
+        "question": "\"Every little bit helps\" means…",
+        "options": [
+          "only big changes are useful",
+          "you need a lot of money",
+          "small actions are useful too"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "You should switch off the fan.",
+          "You should to switch off the fan.",
+          "You should switches off the fan."
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Saving something and not wasting it is called…",
+        "options": [
+          "bill",
+          "conservation",
+          "energy"
+        ],
+        "answer": 1
+      }
+    ]
   }
 ]
