@@ -214,5 +214,94 @@
         "answer": 1
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "South Korea tests a free AI helper for everyone",
+    "topic": "Technology",
+    "level": "Beginner",
+    "news": "On 15 December, South Korea started testing a free AI service for its people. The government says every citizen can use it, and they do not need to pay. The service can answer questions and help with government tasks, for example taxes and official certificates. Some versions work on a phone call or a text message, for people who do not like apps. The full launch is planned for the end of 2026, and other countries are watching closely.",
+    "sources": [
+      {
+        "name": "The Star (Reuters)",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/south-korea-to-introduce-public-ai-service-on-december-15-minister-says-"
+      },
+      {
+        "name": "TechRadar",
+        "url": "https://techradar.com/ai-platforms-assistants/other-governments-will-be-watching-this-closely-south-korea-starts-testing-free-ai-for-the-public"
+      }
+    ],
+    "phrase": {
+      "text": "give it a try",
+      "meaning": "try something new to see if it works or if you like it",
+      "hi": "एक बार आज़माकर देखो",
+      "mr": "एकदा करून बघा"
+    },
+    "examples": [
+      {
+        "sentence": "The new AI helper is free, so many people in Korea want to give it a try.",
+        "note": "\"It\" is the new thing you want to test."
+      },
+      {
+        "sentence": "I've never used a chatbot. — It's easy! Give it a try.",
+        "note": "Often said to encourage a friend who is unsure."
+      },
+      {
+        "sentence": "I don't usually eat spicy food, but I'll give it a try.",
+        "note": "You can also say \"give it a go\". Both are friendly and informal."
+      }
+    ],
+    "words": [
+      {
+        "term": "free",
+        "meaning": "costing no money"
+      },
+      {
+        "term": "citizen",
+        "meaning": "a person who belongs to a country"
+      },
+      {
+        "term": "service",
+        "meaning": "something useful that is done for people"
+      },
+      {
+        "term": "test",
+        "meaning": "use something to check if it works well"
+      }
+    ],
+    "tip": {
+      "title": "Saying what something can do with \"can\"",
+      "text": "Use \"can\" + the base verb to talk about ability. Never add \"to\" or \"-s\" after \"can\". \"The AI helper can answer questions.\" \"My phone can read text aloud.\""
+    },
+    "speak": "Say two or three sentences about something new you want to try, such as an app, a food or a hobby. Use \"give it a try\" and one \"can\" sentence. Example: \"My friend uses a language app. It can check my pronunciation. I want to give it a try!\"",
+    "quiz": [
+      {
+        "question": "\"Give it a try\" means…",
+        "options": [
+          "stop using something",
+          "try something to see if it works",
+          "buy something expensive"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "The app can answer questions.",
+          "The app can to answer questions.",
+          "The app cans answer questions."
+        ],
+        "answer": 0
+      },
+      {
+        "question": "A person who belongs to a country is a…",
+        "options": [
+          "service",
+          "test",
+          "citizen"
+        ],
+        "answer": 2
+      }
+    ]
   }
 ]
