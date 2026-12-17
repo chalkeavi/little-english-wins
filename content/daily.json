@@ -303,5 +303,94 @@
         "answer": 2
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Art by the river: Goa's Serendipity Arts Festival",
+    "topic": "Culture and arts",
+    "level": "Beginner",
+    "news": "A big arts festival is happening now in Panaji, Goa. The Serendipity Arts Festival runs for eight days, from 13 to 20 December 2026, and this is its 11th year. Visitors can enjoy music, dance, theatre, art shows, crafts and food. Many events are free, but people must register online first. Some events happen in surprising places, like a bus stand and a jetty by the river.",
+    "sources": [
+      {
+        "name": "Outlook Traveller",
+        "url": "https://www.outlooktraveller.com/News/serendipity-arts-festival-2026-dates-venues-tickets-and-what-to-expect"
+      },
+      {
+        "name": "Time Out India",
+        "url": "https://www.timeout.com/india/news/serendipity-arts-festival-2026-the-best-things-to-see-this-december-in-goa-120426"
+      }
+    ],
+    "phrase": {
+      "text": "soak up the atmosphere",
+      "meaning": "enjoy and fully feel the mood of a place or an event",
+      "hi": "माहौल का पूरा आनंद लेना",
+      "mr": "वातावरणाचा पुरेपूर आनंद घेणे"
+    },
+    "examples": [
+      {
+        "sentence": "Many visitors walk along the river in Panaji to soak up the atmosphere of the festival.",
+        "note": "Use it for lively places and events: a festival, a market, a match."
+      },
+      {
+        "sentence": "We didn't buy anything at the market. We just soaked up the atmosphere.",
+        "note": "In the past tense, say \"soaked up\"."
+      },
+      {
+        "sentence": "On holiday, I like to sit in a small café and soak up the atmosphere of a new city.",
+        "note": "A similar phrase is \"take in the atmosphere\"."
+      }
+    ],
+    "words": [
+      {
+        "term": "festival",
+        "meaning": "a special time with many events and celebrations"
+      },
+      {
+        "term": "register",
+        "meaning": "put your name on a list so you can join something"
+      },
+      {
+        "term": "exhibition",
+        "meaning": "a show of art or objects for people to see"
+      },
+      {
+        "term": "performance",
+        "meaning": "a show of music, dance or theatre for people"
+      }
+    ],
+    "tip": {
+      "title": "Dates and times with \"from … to …\"",
+      "text": "Use \"from\" for the start and \"to\" for the end of a time. Don't use \"since\" or \"at\" here. \"The festival runs from 13 to 20 December.\" \"The shop is open from 9 a.m. to 6 p.m.\""
+    },
+    "speak": "Talk about a festival, fair or market you like. Say two or three sentences with \"soak up the atmosphere\" and \"from … to …\". Example: \"Every year there is a food fair in my town. It runs from Friday to Sunday. I go there just to soak up the atmosphere.\"",
+    "quiz": [
+      {
+        "question": "\"Soak up the atmosphere\" means…",
+        "options": [
+          "clean a wet room",
+          "enjoy the mood of a place",
+          "leave a place quickly"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "The festival runs since 13 to 20 December.",
+          "The festival runs from 13 at 20 December.",
+          "The festival runs from 13 to 20 December."
+        ],
+        "answer": 2
+      },
+      {
+        "question": "A show of art for people to see is an…",
+        "options": [
+          "exhibition",
+          "register",
+          "festival"
+        ],
+        "answer": 0
+      }
+    ]
   }
 ]
