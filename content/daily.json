@@ -392,5 +392,98 @@
         "answer": 0
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "title": "The shortest day of the year is almost here",
+    "topic": "Science and sky",
+    "level": "Beginner",
+    "news": "Tomorrow, Monday 21 December, is the shortest day of the year in India and the whole northern half of the world. In New Delhi, the sun will rise at about 7:09 a.m. and set at about 5:28 p.m., so there will be only about 10 hours and 19 minutes of daylight. This day is called the winter solstice. It happens because the Earth is tilted, so in December the north gets less sunlight. After this day, the days will slowly start to get longer again.",
+    "sources": [
+      {
+        "name": "Business Today",
+        "url": "https://www.businesstoday.in/latest/trends/photo/shortest-day-of-2026-sun-sets-at-420-pm-in-dibrugarh-and-605-pm-in-mumbai-on-dec-21-570315-2026-11-30"
+      },
+      {
+        "name": "Royal Museums Greenwich",
+        "url": "https://www.rmg.co.uk/stories/time/when-winter-solstice-shortest-day"
+      }
+    ],
+    "phrase": {
+      "text": "make the most of",
+      "meaning": "use something as well as you can while you have it",
+      "hi": "का पूरा फ़ायदा उठाना",
+      "mr": "चा पुरेपूर उपयोग करून घेणे"
+    },
+    "examples": [
+      {
+        "sentence": "The days are short in winter, so I go for a walk at lunchtime to make the most of the sunlight.",
+        "note": "Use it when you have only a little of something: time, light, a chance."
+      },
+      {
+        "sentence": "We only had one day in Mumbai, but we made the most of it.",
+        "note": "In the past tense, say \"made the most of\"."
+      },
+      {
+        "sentence": "Make the most of your free time this weekend. Practise ten minutes of English every day.",
+        "note": "It is often followed by \"it\", \"your time\" or \"the chance\"."
+      }
+    ],
+    "words": [
+      {
+        "term": "daylight",
+        "meaning": "the natural light from the sun during the day"
+      },
+      {
+        "term": "sunrise",
+        "meaning": "the time in the morning when the sun comes up"
+      },
+      {
+        "term": "sunset",
+        "meaning": "the time in the evening when the sun goes down"
+      },
+      {
+        "term": "tilted",
+        "meaning": "leaning to one side, not straight"
+      },
+      {
+        "term": "solstice",
+        "meaning": "the day with the longest or the shortest daylight of the year"
+      }
+    ],
+    "tip": {
+      "title": "short, shorter, the shortest",
+      "text": "For one-syllable adjectives, add -er to compare two things and the + -est for the top of a group. \"Today is shorter than yesterday.\" \"21 December is the shortest day of the year.\""
+    },
+    "speak": "Talk about winter where you live. Say two or three sentences with \"make the most of\" and a word like \"shorter\" or \"the shortest\". Example: \"In winter the evenings are shorter. It gets dark at five. I make the most of the morning sun and walk to work.\"",
+    "quiz": [
+      {
+        "question": "\"Make the most of\" something means…",
+        "options": [
+          "use it as well as you can",
+          "make more of it in a factory",
+          "throw it away"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "21 December is the most short day.",
+          "21 December is the shortest day.",
+          "21 December is the shorter day of the year."
+        ],
+        "answer": 1
+      },
+      {
+        "question": "The time when the sun goes down is called…",
+        "options": [
+          "sunrise",
+          "daylight",
+          "sunset"
+        ],
+        "answer": 2
+      }
+    ]
   }
 ]
