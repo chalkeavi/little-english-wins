@@ -485,5 +485,98 @@
         "answer": 2
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Delhi's big street food festival ends",
+    "topic": "Food",
+    "level": "Beginner",
+    "news": "The 16th National Street Food Festival took place in New Delhi from 18 to 20 December. It was held at Major Dhyan Chand National Stadium, from noon to 10 p.m. each day. More than 500 street food sellers came from 28 states and Union Territories, with over 500 kinds of food. There was a special sweets area, a tea corner called Chai Junction, and a market for handmade goods. The organisers also showed vendors how to keep food safe and clean.",
+    "sources": [
+      {
+        "name": "ThePrint (PTI)",
+        "url": "https://theprint.in/india/delhi-to-host-national-street-food-festival-from-dec-18-500-vendors-from-28-states-to-participate/3127607/"
+      },
+      {
+        "name": "Curly Tales",
+        "url": "https://curlytales.com/india/trending/delhi-hosts-national-street-food-festival-this-weekend-check-venue-stalls-other-deets/"
+      }
+    ],
+    "phrase": {
+      "text": "spoilt for choice",
+      "meaning": "having so many good options that it is hard to choose one",
+      "hi": "इतने अच्छे विकल्प कि चुनना मुश्किल हो",
+      "mr": "इतके चांगले पर्याय की निवडणे कठीण होते"
+    },
+    "examples": [
+      {
+        "sentence": "With more than 500 kinds of food at the festival, visitors were spoilt for choice.",
+        "note": "We usually say \"be spoilt for choice\" or \"feel spoilt for choice\"."
+      },
+      {
+        "sentence": "I was spoilt for choice at the sweets stall, so I bought three different sweets.",
+        "note": "Use it in a happy way: too many good things, not a real problem."
+      },
+      {
+        "sentence": "There are so many good phones now. Buyers are spoilt for choice.",
+        "note": "American English often says \"spoiled for choice\". Both are correct."
+      }
+    ],
+    "words": [
+      {
+        "term": "vendor",
+        "meaning": "a person who sells things, often from a small stall or cart"
+      },
+      {
+        "term": "stall",
+        "meaning": "a small table or shop where things are sold, often outside"
+      },
+      {
+        "term": "variety",
+        "meaning": "a different kind or type of something"
+      },
+      {
+        "term": "handmade",
+        "meaning": "made by a person's hands, not by a machine"
+      },
+      {
+        "term": "hygiene",
+        "meaning": "keeping things clean so people stay healthy"
+      }
+    ],
+    "tip": {
+      "title": "Countable and uncountable: many or much?",
+      "text": "Use \"many\" with things you can count, and \"much\" with things you can't count. \"There were many stalls at the festival.\" \"I didn't drink much tea, but I ate many samosas.\""
+    },
+    "speak": "Talk about your favourite street food. Say two or three sentences with \"spoilt for choice\". Example: \"Near my office there are many food stalls. At lunchtime I am spoilt for choice. Usually I pick pani puri.\"",
+    "quiz": [
+      {
+        "question": "\"Spoilt for choice\" means…",
+        "options": [
+          "the food has gone bad",
+          "there are so many good options it is hard to choose",
+          "you have no choice at all"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Where was the National Street Food Festival held?",
+        "options": [
+          "Mumbai",
+          "Kolkata",
+          "New Delhi"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "There were many stalls.",
+          "There were much stalls.",
+          "There was many stall."
+        ],
+        "answer": 0
+      }
+    ]
   }
 ]
