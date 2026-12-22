@@ -578,5 +578,98 @@
         "answer": 0
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Today is National Mathematics Day in India",
+    "topic": "Learning and numbers",
+    "level": "Beginner",
+    "news": "India celebrates National Mathematics Day every year on 22 December. It is the birthday of Srinivasa Ramanujan, a great Indian mathematician. He was born in 1887 in Erode, Tamil Nadu, and grew up in Kumbakonam. As a student, he taught himself a lot of maths from one book. Today, many schools and colleges hold maths events in his honour.",
+    "sources": [
+      {
+        "name": "MacTutor, University of St Andrews",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan"
+      },
+      {
+        "name": "News On AIR (2025 report on the yearly day)",
+        "url": "https://www.newsonair.gov.in/national-mathematics-day-being-observed-today"
+      },
+      {
+        "name": "Wikipedia: National Mathematics Day (India)",
+        "url": "https://en.wikipedia.org/wiki/National_Mathematics_Day_(India)"
+      }
+    ],
+    "phrase": {
+      "text": "put two and two together",
+      "meaning": "to use the facts you know to guess or understand the truth",
+      "hi": "बातों को जोड़कर सही बात समझ जाना",
+      "mr": "गोष्टी जोडून खरे काय ते ओळखणे"
+    },
+    "examples": [
+      {
+        "sentence": "I saw number posters all over the school, so I put two and two together. It was Mathematics Day!",
+        "note": "The past form is also \"put\": \"Yesterday I put two and two together.\""
+      },
+      {
+        "sentence": "The teacher brought a cake with \"22 December\" on it. The students put two and two together and said, \"It's Ramanujan's birthday!\"",
+        "note": "Use it when small facts help you understand something. Nobody told you directly."
+      },
+      {
+        "sentence": "Her bag was packed and a taxi was waiting. He put two and two together and knew she was leaving.",
+        "note": "You can use this phrase about everyday life. It does not need real numbers."
+      }
+    ],
+    "words": [
+      {
+        "term": "mathematician",
+        "meaning": "a person who studies or works in maths"
+      },
+      {
+        "term": "celebrate",
+        "meaning": "to do something special because a day is important"
+      },
+      {
+        "term": "honour",
+        "meaning": "respect that you show to someone (\"in his honour\" means to show respect for him)"
+      },
+      {
+        "term": "teach yourself",
+        "meaning": "to learn something without a teacher"
+      }
+    ],
+    "tip": {
+      "title": "Myself, yourself, himself, herself",
+      "text": "Use these words when the same person does the action and receives it. \"Ramanujan taught himself maths.\" \"I am teaching myself English.\" Don't say \"I am teaching me English.\""
+    },
+    "speak": "Tell a short story about a time you guessed something from small facts. Say two or three sentences with \"put two and two together\". Example: \"I came home and the lights were off. Then I heard my friends laughing. I put two and two together. It was a surprise party!\"",
+    "quiz": [
+      {
+        "question": "\"Put two and two together\" means…",
+        "options": [
+          "use the facts to understand something",
+          "do your maths homework",
+          "put four things in a box"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Whose birthday is National Mathematics Day in India?",
+        "options": [
+          "Aryabhata",
+          "C. V. Raman",
+          "Srinivasa Ramanujan"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "She taught hers to cook.",
+          "She taught herself to cook.",
+          "She taught sheself to cook."
+        ],
+        "answer": 1
+      }
+    ]
   }
 ]
