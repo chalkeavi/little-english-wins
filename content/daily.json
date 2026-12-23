@@ -671,5 +671,94 @@
         "answer": 1
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Extra trains for the holiday season",
+    "topic": "Travel",
+    "level": "Beginner",
+    "news": "Many people in India travel at Christmas and New Year, so trains get very full. This year, Central Railway is running 40 special train services to help. The trains run around Christmas and New Year, until 3 January. Some go from Mumbai to Goa, Nagpur and Kerala. Other special trains will run from Bengaluru to Belagavi and from Mangaluru to Goa.",
+    "sources": [
+      {
+        "name": "ITDC India e-Press",
+        "url": "https://itdcindia.com/central-railway-announces-40-christmas-holiday-special-trains/"
+      },
+      {
+        "name": "Deccan Herald",
+        "url": "https://www.deccanherald.com/india/karnataka/bengaluru/christmas-new-year-railways-to-run-special-trains-from-bengaluru-to-belagavi-delhi-4255796"
+      }
+    ],
+    "phrase": {
+      "text": "beat the rush",
+      "meaning": "to do something early, before it gets very busy or crowded",
+      "hi": "भीड़ होने से पहले काम कर लेना",
+      "mr": "गर्दी होण्याआधी काम उरकणे"
+    },
+    "examples": [
+      {
+        "sentence": "We booked our train tickets early to beat the rush.",
+        "note": "\"To beat the rush\" often comes at the end. It tells us why you did something early."
+      },
+      {
+        "sentence": "Let's go to the station at six o'clock and beat the rush.",
+        "note": "Use \"Let's\" to suggest a plan to your friends or family."
+      },
+      {
+        "sentence": "I do my shopping on Monday morning to beat the weekend rush.",
+        "note": "You can add a word before \"rush\": the weekend rush, the morning rush, the holiday rush."
+      }
+    ],
+    "words": [
+      {
+        "term": "special train",
+        "meaning": "an extra train that runs only for a short time"
+      },
+      {
+        "term": "crowded",
+        "meaning": "full of people"
+      },
+      {
+        "term": "book",
+        "meaning": "to pay for or keep a seat, room or ticket before you need it"
+      },
+      {
+        "term": "platform",
+        "meaning": "the place in a station where you get on and off a train"
+      }
+    ],
+    "tip": {
+      "title": "From … to …",
+      "text": "Use \"from\" for the start and \"to\" for the end. For places: \"The train goes from Mumbai to Goa.\" For time: \"I work from nine to five.\""
+    },
+    "speak": "Imagine you are planning a holiday trip. Say two or three sentences with \"beat the rush\". Example: \"I am going to my village for New Year. I will leave early in the morning to beat the rush. I want to get a good seat.\"",
+    "quiz": [
+      {
+        "question": "\"Beat the rush\" means…",
+        "options": [
+          "run faster than a train",
+          "go early, before it is crowded",
+          "wait until everyone has left"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Why are there extra trains now?",
+        "options": [
+          "Many people travel for the holidays",
+          "Train tickets are free",
+          "The old trains are all closed"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "The train goes to Mumbai from at Goa.",
+          "The train goes Mumbai to from Goa.",
+          "The train goes from Mumbai to Goa."
+        ],
+        "answer": 2
+      }
+    ]
   }
 ]
