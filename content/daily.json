@@ -760,5 +760,94 @@
         "answer": 2
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "A very big moon on Christmas Eve",
+    "topic": "Science and sky",
+    "level": "Beginner",
+    "news": "Look up at the sky tonight! The Moon is full, and it is a \"supermoon\". This means that the full Moon is close to the Earth, so it looks a little bigger and brighter than usual. It is the closest full Moon since 2018, at about 357,000 kilometres away. Look to the east soon after sunset, and you will see it come up.",
+    "sources": [
+      {
+        "name": "EarthSky",
+        "url": "https://earthsky.org/moon-phases/december-full-moon/"
+      },
+      {
+        "name": "BBC Sky at Night Magazine",
+        "url": "https://skyatnightmagazine.com/news/christmas-eve-supermoon-2026"
+      }
+    ],
+    "phrase": {
+      "text": "once in a blue moon",
+      "meaning": "very rarely; almost never",
+      "hi": "बहुत ही कम, कभी-कभार",
+      "mr": "फार क्वचित, कधीतरीच"
+    },
+    "examples": [
+      {
+        "sentence": "A full Moon this close to the Earth comes once in a blue moon.",
+        "note": "The phrase usually goes at the end of the sentence. It does not mean that the Moon is blue."
+      },
+      {
+        "sentence": "I look at the stars once in a blue moon, but tonight I will go outside.",
+        "note": "Use the present simple (I look, I go) to talk about how often you do something."
+      },
+      {
+        "sentence": "My brother lives far away, so he visits us once in a blue moon.",
+        "note": "You can use it for people, food, trips and hobbies: anything that happens very rarely."
+      }
+    ],
+    "words": [
+      {
+        "term": "full moon",
+        "meaning": "the Moon when it looks like a complete circle"
+      },
+      {
+        "term": "bright",
+        "meaning": "full of light"
+      },
+      {
+        "term": "rare",
+        "meaning": "not happening often"
+      },
+      {
+        "term": "sunset",
+        "meaning": "the time in the evening when the sun goes down"
+      }
+    ],
+    "tip": {
+      "title": "\"Since\" or \"for\"?",
+      "text": "Use \"since\" with the starting point: \"I have lived here since 2018.\" Use \"for\" with a length of time: \"I have lived here for eight years.\""
+    },
+    "speak": "What do you do very rarely? Say two or three sentences with \"once in a blue moon\". Example: \"I eat at a restaurant once in a blue moon. I usually cook at home. Tonight I will look at the big Moon with my family.\"",
+    "quiz": [
+      {
+        "question": "\"Once in a blue moon\" means…",
+        "options": [
+          "every night",
+          "when the Moon is blue",
+          "very rarely"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Why does the Moon look a little bigger tonight?",
+        "options": [
+          "It is close to the Earth",
+          "It is growing",
+          "It is near the Sun"
+        ],
+        "answer": 0
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "I have worked here for 2020.",
+          "I have worked here since 2020.",
+          "I have worked here since five years."
+        ],
+        "answer": 1
+      }
+    ]
   }
 ]
