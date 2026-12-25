@@ -849,5 +849,98 @@
         "answer": 1
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Merry Christmas! Time for plum cake",
+    "topic": "Food and festivals",
+    "level": "Beginner",
+    "news": "Today is Christmas Day, and many families in India are sharing plum cake. This dark, sweet cake is full of dried fruit, nuts and spices like cinnamon. Some families start weeks before Christmas, because the fruit needs a long time to soak. A famous story says that a baker in Thalassery, Kerala, made a Christmas cake for a British planter in 1883. In Mangalore, neighbours and friends also give each other homemade Christmas sweets.",
+    "sources": [
+      {
+        "name": "Asia Media Centre",
+        "url": "https://www.asiamediacentre.org.nz/opinion-and-analysis/in-india-plum-cake-takes-centre-stage-during-christmas"
+      },
+      {
+        "name": "The Better India",
+        "url": "https://thebetterindia.com/food/christmas-foods-india-history-traditions-10931478"
+      }
+    ],
+    "phrase": {
+      "text": "a piece of cake",
+      "meaning": "something that is very easy to do",
+      "hi": "बहुत आसान काम, बाएँ हाथ का खेल",
+      "mr": "अगदी सोपे काम, डाव्या हाताचा मळ"
+    },
+    "examples": [
+      {
+        "sentence": "Making a good plum cake is not a piece of cake. It takes a lot of time!",
+        "note": "Here the speaker plays with words. The first cake is real food, and the second one means \"easy\"."
+      },
+      {
+        "sentence": "My aunt bakes every week, so a Christmas cake is a piece of cake for her.",
+        "note": "Use \"for\" + person to say who finds it easy: for her, for me, for them."
+      },
+      {
+        "sentence": "Don't worry about the English test. It was a piece of cake!",
+        "note": "Use it with the verb \"be\": it is, it was, it will be a piece of cake. It is friendly, informal English."
+      }
+    ],
+    "words": [
+      {
+        "term": "dried fruit",
+        "meaning": "fruit with the water taken out, such as raisins"
+      },
+      {
+        "term": "spice",
+        "meaning": "something like cinnamon or ginger that gives food a strong taste"
+      },
+      {
+        "term": "soak",
+        "meaning": "to leave something in liquid for a long time"
+      },
+      {
+        "term": "bake",
+        "meaning": "to cook bread or cake in an oven"
+      },
+      {
+        "term": "neighbour",
+        "meaning": "a person who lives near you"
+      }
+    ],
+    "tip": {
+      "title": "\"Cake\" or \"a piece of cake\"?",
+      "text": "Some food words have no plural when we talk about the food in general, so we count the pieces. Say \"I ate two pieces of cake\" and \"Can I have a slice of bread?\" Don't say \"two breads\"."
+    },
+    "speak": "What is easy for you? Say two or three sentences with \"a piece of cake\". Example: \"Cooking rice is a piece of cake for me. Baking is difficult. Today I will try a small cake with my sister.\"",
+    "quiz": [
+      {
+        "question": "\"It was a piece of cake\" means…",
+        "options": [
+          "It was very sweet",
+          "It was very easy",
+          "It was very small"
+        ],
+        "answer": 1
+      },
+      {
+        "question": "Why do some families start weeks before Christmas?",
+        "options": [
+          "The oven is slow",
+          "The cake is very big",
+          "The fruit needs time to soak"
+        ],
+        "answer": 2
+      },
+      {
+        "question": "Choose the correct sentence.",
+        "options": [
+          "I ate two pieces of cake.",
+          "I ate two piece of cake.",
+          "I ate two pieces of cakes."
+        ],
+        "answer": 0
+      }
+    ]
   }
 ]
